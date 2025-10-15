@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ILHAMKUDO LYRIC VIDEOS</title>
+
+    <!-- ===== CSS ===== -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- ===== FONT ===== -->
+    <style>
+      @font-face {
+        font-family: "BebasNeue-Regular";
+        src: url("fonts/BebasNeue-Regular.ttf") format("truetype");
+        font-weight: normal;
+        font-style: normal;
+      }
+    </style>
+
+    <!-- ===== AOS ANIMATION ===== -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const fadeElements = document.querySelectorAll(".fade-in");
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.2 }
+      );
+
+      fadeElements.forEach((el) => observer.observe(el));
+    });
+  </script>
+
+  <body>
+    <!-- ===== NAVBAR ===== -->
+    <header class="navbar">
+      <div class="logo">
+        <img src="images/logo.png" alt="ILHAMKUDO Logo" />
+      </div>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#lyric-videos">Lyric Videos</a>
+        <a href="#briefly-describe">Briefly Describe</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section
+      id="home"
+      class="hero"
+      style="background-image: url('images/background.jpg')"
+    >
+      <div class="hero-overlay"></div>
+      <div class="hero-content" data-aos="zoom-in-up">
+        <h2 class="hero-title">
+          TRANSFORM YOUR TRACK INTO A STRIKING VISUAL EXPERIENCE
+        </h2>
+      </div>
+    </section>
+
+    <!-- ===== LYRICS VIDEOS SECTION ===== -->
+    <section id="lyric-videos" class="lyric-videos" data-aos="fade-up">
+      <h2>LYRIC VIDEOS</h2>
+      <p>Some of my lyric video works — click to watch!</p>
+
+      <div class="video-grid">
+        <div class="video-item" data-video="A92VGXpL2vE">
+          <img
+            src="https://img.youtube.com/vi/A92VGXpL2vE/hqdefault.jpg"
+            alt="Lyric Video 1"
+          />
+        </div>
+        <div class="video-item" data-video="PMfMmTJeDG8">
+          <img
+            src="https://img.youtube.com/vi/PMfMmTJeDG8/hqdefault.jpg"
+            alt="Lyric Video 2"
+          />
+        </div>
+        <div class="video-item" data-video="YIjtjgJ_vbs">
+          <img
+            src="https://img.youtube.com/vi/YIjtjgJ_vbs/hqdefault.jpg"
+            alt="Lyric Video 3"
+          />
+        </div>
+        <div class="video-item" data-video="tf7x2ziJ0cQ">
+          <img
+            src="https://img.youtube.com/vi/tf7x2ziJ0cQ/hqdefault.jpg"
+            alt="Lyric Video 4"
+          />
+        </div>
+        <div class="video-item" data-video="xzaLn0I7Nvc">
+          <img
+            src="https://img.youtube.com/vi/xzaLn0I7Nvc/hqdefault.jpg"
+            alt="Lyric Video 5"
+          />
+        </div>
+        <div class="video-item" data-video="Xd0igtPDrEI">
+          <img
+            src="https://img.youtube.com/vi/Xd0igtPDrEI/hqdefault.jpg"
+            alt="Lyric Video 6"
+          />
+        </div>
+        <div class="video-item" data-video="u_4LDaXE2a4">
+          <img
+            src="https://img.youtube.com/vi/u_4LDaXE2a4/hqdefault.jpg"
+            alt="Lyric Video 7"
+          />
+        </div>
+        <div class="video-item" data-video="C8bI9_dEW2c">
+          <img
+            src="https://img.youtube.com/vi/C8bI9_dEW2c/hqdefault.jpg"
+            alt="Lyric Video 8"
+          />
+        </div>
+      </div>
+
+      <a
+        href="https://www.youtube.com/playlist?list=PLPwZmXbYsYdPJCC0AKLBLlb-4qZaYxcZL"
+        target="_blank"
+        class="view-all-btn"
+        data-aos="zoom-in"
+      >
+        VIEW ALL PROJECTS
+      </a>
+    </section>
+
+    <!-- ===== BRIEFLY DESCRIBE ===== -->
+    <section id="briefly-describe" class="about" data-aos="fade-up">
+      <h2>BRIEFLY DESCRIBE</h2>
+      <p>
+        A lyric video is truly an essential tool to promote your song. It helps
+        make your music look as brutal as it sounds.
+      </p>
+
+      <p class="section-subtitle">SERVICES:</p>
+      <ul class="service-list">
+        <li>Music Video / Live Session Editing</li>
+        <li>Teasers / Reels / Promo Content</li>
+        <li>Glitch, Horror, and Cinematic FX</li>
+        <li>Perfectly synced to breakdowns & screams</li>
+      </ul>
+
+      <p class="section-subtitle">WHAT DO I NEED TO GET STARTED?</p>
+      <ul class="require-list">
+        <li>WAV file of your song</li>
+        <li>Band logo</li>
+        <li>High-resolution artwork (clean, no logo or text)</li>
+        <li>Cover artwork — the one used on Spotify and digital platforms</li>
+        <li>
+          Digital platform info (we assume your song will be available on the
+          most common streaming platforms). We create a visualizer for the lyric
+          video including the most popular platform logos.
+        </li>
+        <li>Most important: text file with lyrics — spelling checked</li>
+        <li>
+          If you don't have artwork available, I can create a custom background
+          for you (simple textured visuals).
+        </li>
+      </ul>
+
+      <p>
+        Please send all assets via Google Drive, WeTransfer, Dropbox, or any
+        platform you prefer.
+      </p>
+
+      <p>
+        It will be my pleasure to work with you and provide a great service. If
+        you have any further questions, feel free to reach out.
+      </p>
+
+      <p class="section-subtitle">REQUIREMENTS:</p>
+      <p>For a custom offer, kindly contact me first.</p>
+    </section>
+
+    <!-- ===== PRICING SECTION ===== -->
+    <section id="pricing" class="pricing-section" data-aos="zoom-in-up">
+      <h2>PRICING</h2>
+      <p class="pricing-intro">
+        Choose the perfect package for your next lyric video project.
+      </p>
+      <div class="pricing-grid">
+        <div class="pricing-card" data-aos="fade-up">
+          <h3>BASIC</h3>
+          <p class="price">$100</p>
+          <ul>
+            <li>Text Animation</li>
+            <li>Standard Background</li>
+            <li>Delivery in 14 days</li>
+          </ul>
+        </div>
+
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="100">
+          <h3>STANDARD</h3>
+          <p class="price">$140</p>
+          <ul>
+            <li>Dynamic Motion</li>
+            <li>Wiggle + Camera Movement</li>
+            <li>Delivery in 21 days</li>
+          </ul>
+        </div>
+
+        <div class="pricing-card" data-aos="fade-up" data-aos-delay="200">
+          <h3>PREMIUM</h3>
+          <p class="price">$200</p>
+          <ul>
+            <li>Full Cinematic FX</li>
+            <li>3D Layered Animation</li>
+            <li>Artwork Integration</li>
+            <li>Delivery in 21 days</li>
+          </ul>
+        </div>
+      </div>
+      <a
+        href="https://ig.me/m/ilhamkudo?text=Hey!%20I%27d%20to%20get%20a%20brutal%20lyrics%20video%20for%20my%20track.%20Let%27s%20talk%21"
+        target="_blank"
+        class="order-btn"
+      >
+        Need a lyric video? Let's get rolling! Drop a DM
+      </a>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about-section" data-aos="fade-right">
+      <h2>ABOUT</h2>
+      <p>
+        Motion, Lyrics Video, Video Editor Hello there, I'm a Motion Graphics
+        Artist, Video Editing Specialist, and a seasoned creator of Animated
+        Lyric Videos. I specialise in creating high-quality videos for metal,
+        rock, and many other music genres. My work is dedicated to capturing the
+        raw energy, atmosphere, and identity of each band, whether emerging or
+        already well-established. Through powerful visuals and dynamic editing,
+        I aim to highlight the unique character of every performance, helping
+        bands connect with their audience on a deeper level.
+      </p>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="contact" data-aos="fade-up">
+      <h2>LET’S CREATE YOUR NEXT VIDEO</h2>
+      <p>Ready to make your music look as brutal as it sounds?</p>
+
+      <div class="contact-icons">
+        <a
+          href="https://www.instagram.com/ilhamkudo/?hl=id"
+          target="_blank"
+          title="Instagram"
+          aria-label="Instagram"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.35 3.608 1.325.975.975 1.263 2.242 1.325 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.062 1.366-.35 2.633-1.325 3.608-.975.975-2.242 1.263-3.608 1.325-1.266.058-1.646.07-4.85.07s-3.584-.012-4.85-.07c-1.366-.062-2.633-.35-3.608-1.325-.975-.975-1.263-2.242-1.325-3.608C2.175 15.747 2.163 15.367 2.163 12s.012-3.584.07-4.85c.062-1.366.35-2.633 1.325-3.608C4.533 2.583 5.8 2.295 7.166 2.233 8.432 2.175 8.812 2.163 12 2.163m0-2.163C8.741 0 8.332.013 7.052.072 5.772.131 4.678.363 3.757 1.285 2.835 2.207 2.603 3.301 2.544 4.581.013 8.333 0 8.742 0 12s.013 3.667.072 4.948c.059 1.28.291 2.374 1.213 3.295.922.922 2.016 1.154 3.296 1.213C8.333 23.987 8.742 24 12 24s3.667-.013 4.948-.072c1.28-.059 2.374-.291 3.295-1.213.922-.922 1.154-2.016 1.213-3.296.059-1.281.072-1.69.072-4.948s-.013-3.667-.072-4.948c-.059-1.28-.291-2.374-1.213-3.296-.922-.922-2.016-1.154-3.296-1.213C15.667.013 15.258 0 12 0z"
+            />
+            <path
+              d="M12 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"
+            />
+            <circle cx="18.406" cy="5.594" r="1.44" />
+          </svg>
+        </a>
+
+        <a
+          href="https://www.facebook.com/IlhamFirdaus666/"
+          target="_blank"
+          title="Facebook"
+          aria-label="Facebook"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M22.675 0h-21.35C.597 0 0 .597 0 1.326v21.348C0 23.403.597 24 1.326 24h11.49v-9.294H9.692V11.31h3.124V8.41c0-3.1 1.893-4.788 4.657-4.788 1.325 0 2.464.099 2.795.143v3.24h-1.918c-1.504 0-1.796.715-1.796 1.764v2.312h3.59l-.467 3.396h-3.123V24h6.116C23.403 24 24 23.403 24 22.674V1.326C24 .597 23.403 0 22.675 0z"
+            />
+          </svg>
+        </a>
+
+        <a
+          href="https://www.tiktok.com/@ilhamkudo"
+          target="_blank"
+          title="TikTok"
+          aria-label="TikTok"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              d="M12.66 0h3.09c.17 1.31.68 2.54 1.49 3.58.9 1.09 2.14 1.82 3.52 2.07v3.24a7.66 7.66 0 0 1-4.03-1.16v7.4a6.9 6.9 0 1 1-6.9-6.9c.26 0 .52.01.77.04v3.3a3.6 3.6 0 1 0 3.6 3.6V0z"
+            />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== VIDEO POPUP OVERLAY ===== -->
+    <div id="video-popup" class="video-popup" style="display: none">
+      <div class="video-popup-content">
+        <span class="close-btn">&times;</span>
+        <iframe
+          id="youtube-frame"
+          width="100%"
+          height="500"
+          frameborder="0"
+          allow="autoplay; encrypted-media"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+      <p>© 2022 ILHAMKUDO LYRIC VIDEOS. All rights reserved.</p>
+    </footer>
+
+    <!-- ===== SCRIPT ===== -->
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1200,
+        once: true,
+      });
+    </script>
+    <!-- ===== VIDEO POPUP OVERLAY ===== -->
+    <div id="video-popup" class="video-popup" style="display: none">
+      <div class="video-popup-content">
+        <span class="close-btn">&times;</span>
+        <iframe
+          id="youtube-frame"
+          width="100%"
+          height="500"
+          frameborder="0"
+          allow="autoplay; encrypted-media"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </body>
+</html>
+
+<link
+  rel="preload"
+  as="font"
+  href="fonts/BebasNeue-Regular.ttf"
+  type="font/ttf"
+  crossorigin
+/>

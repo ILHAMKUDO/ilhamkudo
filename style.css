@@ -1,0 +1,472 @@
+/* ===== FONT GLOBAL ===== */
+@font-face {
+  font-family: "BebasNeue-Regular";
+  src: url("fonts/BebasNeue-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "BebasNeue-Regular", sans-serif;
+  background-color: #000;
+  color: #fff;
+  letter-spacing: 1.5px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 60px;
+  z-index: 1000;
+  backdrop-filter: blur(6px);
+}
+
+.logo img {
+  height: 50px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #fff;
+  font-size: 18px;
+  letter-spacing: 3px;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #1472e5;
+  text-shadow: 0 0 8px rgba(20, 114, 229, 0.6);
+}
+
+/* ===== HERO SECTION (HOME) ===== */
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  background: url("images/hero-bg.jpg") center center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(1px);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 0 20px;
+}
+
+/* 🟦 HERO TITLE — diperbaiki agar tidak kepotong di layar kecil */
+.hero-title {
+  font-size: clamp(1.8rem, 5vw, 3.8rem);
+  max-width: 750px;
+  margin: 0 auto;
+  letter-spacing: 3px;
+  color: #fff;
+  text-transform: uppercase;
+  line-height: 1.2;
+  text-shadow: 0 2px 15px rgba(0, 0, 0, 0.6);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-wrap: break-word;
+  hyphens: auto;
+}
+
+/* ===== SECTION BASE ===== */
+section {
+  padding: 100px 80px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 42px;
+  letter-spacing: 4px;
+  margin-bottom: 30px;
+  text-transform: uppercase;
+  font-weight: normal;
+  color: #1472e5;
+  text-shadow: 0 0 8px rgba(20, 114, 229, 0.45),
+    0 0 18px rgba(20, 114, 229, 0.25);
+}
+
+/* ===== LYRICS VIDEOS ===== */
+.lyric-videos {
+  scroll-margin-top: 1px;
+  padding-top: 80px;
+}
+
+.lyric-videos p {
+  margin-top: 0;
+  margin-bottom: 35px;
+  font-size: 20px;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.video-item {
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.video-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.video-item:hover img {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(20, 114, 229, 0.5);
+}
+
+.view-all-btn {
+  display: inline-block;
+  margin-top: 40px;
+  text-decoration: none;
+  color: #fff;
+  border: 2px solid #1472e5;
+  padding: 10px 25px;
+  letter-spacing: 2px;
+  transition: background 0.3s ease, color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.view-all-btn:hover {
+  background: #1472e5;
+  color: #fff;
+  box-shadow: 0 0 15px rgba(20, 114, 229, 0.5);
+}
+
+/* ===== VIDEO POPUP ===== */
+.video-popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.video-popup-content {
+  position: relative;
+  width: 80%;
+  max-width: 900px;
+}
+
+.close-btn {
+  position: absolute;
+  top: -35px;
+  right: 0;
+  font-size: 40px;
+  cursor: pointer;
+  color: #fff;
+}
+
+/* ===== BRIEFLY DESCRIBE ===== */
+.about {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+  color: #fff;
+}
+
+.about h2 {
+  text-align: center;
+  margin-bottom: 7px;
+}
+
+.about p,
+.about li {
+  font-size: 20px;
+  margin-bottom: 7px;
+}
+
+.about .section-subtitle {
+  margin-top: 20px;
+  font-size: 24px;
+  letter-spacing: 2px;
+  color: #1472e5;
+  text-shadow: 0 0 8px rgba(20, 114, 229, 0.4);
+}
+
+.about ul {
+  margin-left: 25px;
+  list-style: none;
+}
+
+.about ul li::before {
+  content: "• ";
+  color: #1472e5;
+}
+
+/* ===== PRICING SECTION ===== */
+.pricing-section {
+  background: #111;
+  padding: 90px 50px;
+  text-align: center;
+}
+
+.pricing-section h2 {
+  margin-bottom: 10px;
+}
+
+.pricing-intro {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.pricing-card {
+  background: #1b1b1b;
+  padding: 30px 30px;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #333;
+}
+
+.pricing-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(20, 114, 229, 0.4);
+}
+
+.pricing-card h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: #1472e5;
+  letter-spacing: 2px;
+  text-shadow: 0 0 6px rgba(20, 114, 229, 0.4);
+}
+
+.price {
+  font-size: 40px;
+  margin: 10px 0 25px;
+}
+
+.pricing-card ul {
+  list-style: none;
+  text-align: left;
+  margin-top: 10px;
+}
+
+.pricing-card ul li {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact {
+  background-color: #0a0a0a;
+  color: #fff;
+  text-align: center;
+  padding: 5px 20px;
+  font-family: "BebasNeue-Regular", sans-serif;
+  letter-spacing: 1px;
+}
+
+.contact h2 {
+  font-size: 2.6rem;
+  margin-bottom: 10px;
+}
+
+.contact p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 15px;
+}
+
+.contact-icons a svg {
+  width: 20px;
+  height: 20px;
+  color: #1472e5;
+  transition: transform 0.3s ease, color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.contact-icons a:hover svg {
+  transform: scale(1.25);
+  color: #fff;
+  text-shadow: 0 0 8px rgba(20, 114, 229, 0.6);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #000;
+  font-size: 18px;
+  letter-spacing: 2px;
+  color: #999;
+}
+
+/* ========== RESPONSIVE UNTUK HP ========== */
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 0;
+    gap: 5px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    text-align: center;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .hero {
+    height: 70vh;
+    background-position: center;
+    background-size: cover;
+    padding: 0 10px;
+  }
+
+  .hero-title {
+    font-size: clamp(1.4rem, 7vw, 2.5rem);
+    text-align: center;
+    letter-spacing: 1px;
+    line-height: 1.15;
+    padding: 0 10px;
+    overflow-wrap: anywhere;
+    hyphens: auto;
+  }
+
+  .video-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  section h2 {
+    font-size: 1.5rem;
+    text-shadow: 0 0 6px rgba(20, 114, 229, 0.35);
+  }
+
+  section p,
+  ul {
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .pricing-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .pricing-card {
+    width: 90%;
+  }
+
+  .contact-icons {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  footer p {
+    font-size: 0.8rem;
+  }
+}
+.order-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 28px;
+  font-size: 1.2rem;
+  font-family: "BebasNeue-Regular", sans-serif;
+  letter-spacing: 2px;
+  text-decoration: none;
+  color: #fff;
+  background: #1472e5;
+  border-radius: 5px;
+  box-shadow: 0 0 15px rgba(20, 114, 229, 0.4);
+  transition: all 0.3s ease;
+}
+
+.order-btn:hover {
+  background: #fff;
+  color: #111;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.5);
+}
+
+.order-btn {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 14px 35px;
+  border: 2px solid #1472e5;
+  color: #fff;
+  font-size: 1.1rem;
+  letter-spacing: 2px;
+  text-decoration: none;
+  text-transform: uppercase;
+  background: transparent;
+  transition: all 0.35s ease;
+  font-family: "BebasNeue-Regular", sans-serif;
+  border-radius: 8px;
+}
+
+.order-btn:hover {
+  background: #1472e5;
+  color: #fff;
+  box-shadow: 0 0 20px rgba(20, 114, 229, 0.5);
+  transform: scale(1.05);
+}
+
+/* RESPONSIVE FIX */
+@media (max-width: 480px) {
+  .order-btn {
+    padding: 12px 25px;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+  }
+}
